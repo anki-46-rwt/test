@@ -9,5 +9,6 @@ app.get("/oauth",(req,res)=>{
 })
 app.get("/",(req,res)=>{
     console.log("working")
+    res.send("WORKING")
 })
 app.listen(3000,()=>{console.log("server is up and running")})
